@@ -1,0 +1,9 @@
+*.go
+!main.go
+!firestore.go
+!handlers.go
+go.mod
+go.sum
+.env
+service-account.json
+
